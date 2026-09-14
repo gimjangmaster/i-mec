@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOMContentLoaded</title>
+    <link rel="stylesheet" href="dk.css">
+
+    <script>
+        
+        
+
+        document.addEventListener("DOMContentLoaded", () => {
+                const input = document.querySelector('#first')
+                const botton = document.querySelector('#home')
+                const output = document.querySelector('#second')
+                const select = document.querySelector('#fuck')
+                const h1 = document.querySelector('h1')
+
+                
+
+                botton.addEventListener('click', (event) => {
+                        const df = select.value
+                        console.log(df)
+                        dkd = Number(input.value)
+                        kdk = Number(output.value)
+                        if (df == '+'){
+                            h1.textContent = `${dkd + kdk}`
+                        }
+                        else if (df == '-'){
+                            h1.textContent = `${dkd - kdk}`;
+
+                        }
+                        else if (df == '*'){
+                            h1.textContent = `${dkd * kdk}`
+                            
+                        }
+                        else if (df == '/'){
+                            h1.textContent = `${dkd / kdk}`
+                            
+                        }
+                    })
+
+                })
+                
+
+
+                
+            
+
+
+            
+
+        
+
+        
+    </script>
+</head>
+<body>
+
+
+
+    
+
+    <botton id="home">집가고싶다</botton>
+
+
+    <input type="text" id="first">
+    <input type="text" id="fuck">
+    <input type="text" id = "second">
+    
+    <h1></h1>
+    
+</body>
+</html>
