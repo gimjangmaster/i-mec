@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>성장 퀘스트 | 목표 관리</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div class="brand-mark">✦</div>
+      <div>
+        <h1>나의 성장 퀘스트</h1>
+        <div class="subtitle">작은 문제를 해결하며 한 단계씩 성장해요.</div>
+      </div>
+    </div>
+    <div class="today" id="today"></div>
+  </header>
+
+  <section class="top-grid">
+    <article class="panel">
+      <div class="profile">
+        <div class="avatar" aria-hidden="true"><img></div>
+        <div>
+          <div class="eyebrow">MY CHARACTER</div>
+          <h2 id = 'last'></h2>
+          <span class="level-chip" id="levelChip">Lv. 1 · 시작 단계</span>
+        </div>
+      </div>
+      <div class="xp-line"><span>경험치 게이지</span><strong id="xpText">0 / 300 EXP</strong></div>
+      <div class="bar"><div class="bar-fill" id="xpBar"></div></div>
+      <div class="stats-mini">
+        <div class="mini"><span>🔥 해결한 문제</span><strong><span id="streak" style="display:inline;color:inherit;font-size:19px">0</span>일</strong></div>
+        <div class="mini"><span>🏆 완료 퀘스트</span><strong id="completedMini">0개</strong></div>
+      </div>
+    </article>
+
+
+  <section class="main-grid">
+    <article class="panel">
+      <div class="section-title"><div><h2>레벨 선택</h2><p>현재 도전할 성장 단계를 골라보세요.</p></div></div>
+      <div class="level-list" id="levelList">
+        <button class="level-btn active" data-level="1"><span><span class="level-name">Lv. 1</span><span class="level-duration" style="display:block">1단계 · 개념</span></span><span class="level-arrow">›</span></button>
+        <button class="level-btn" data-level="2"><span><span class="level-name">Lv. 2</span><span class="level-duration" style="display:block">2단계 · 유형</span></span><span class="level-arrow">›</span></button>
+        <button class="level-btn" data-level="3"><span><span class="level-name">Lv. 3</span><span class="level-duration" style="display:block">3단계 · 심화</span></span><span class="level-arrow">›</span></button>
+      </div>
+      <div class="level-note" id="levelNote">기본 습관을 만들고 목표를 꾸준히 실천하는 단계예요.</div>
+    </article>
+
+    <article class="panel">
+      <div class="section-title">
+        <div><h2 id="goalHeading">1단계 문제</h2><p id="goalSubheading">해결할 문제 3개</p></div>
+        <div class="goal-progress"><strong id="progressText">0 / 3 완료</strong><div class="bar"><div class="bar-fill" id="goalBar"></div></div></div>
+      </div>
+      <div class="goal-list" id="goalList"></div>
+    </article>
+  </section>
+
+  <section class="bottom-grid">
+    <article class="summary"><div class="summary-top"><span>연속 기록</span><span class="summary-icon">🔥</span></div><strong id="sumStreak">0일</strong><small>목표를 꾸준히 이어가요</small></article>
+    <article class="summary"><div class="summary-top"><span>완료한 목표</span><span class="summary-icon">✓</span></div><strong id="sumGoals">0 / 9</strong><small>전체 단계 기준</small></article>
+    <article class="summary"><div class="summary-top"><span>획득 경험치</span><span class="summary-icon">⚡</span></div><strong id="sumXP">0 EXP</strong><small>목표 하나당 100 EXP</small></article>
+    <article class="summary"><div class="summary-top"><span>다음 레벨까지</span><span class="summary-icon">🌱</span></div><strong id="sumNext">300 EXP</strong><small id="nextCaption">다음 단계까지 남은 경험치</small></article>
+  </section>
+  <footer>오늘의 작은 실천이 내일의 성장을 만들어요. ✦</footer>
+</div>
+<script src="java.js"></script>
+
+
+</body>
+</html>
