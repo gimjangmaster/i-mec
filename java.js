@@ -14,6 +14,7 @@ if (!sessionStorage.getItem("visited")) {
 
 
 const bbalue = JSON.parse(localStorage.getItem('value'))
+console.log(bbalue)
 const img = document.querySelector('img')
 const h2 = document.getElementById('last')
 
