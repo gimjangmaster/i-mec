@@ -9,6 +9,9 @@ if (!sessionStorage.getItem("visited")) {
 const bbalue = JSON.parse(localStorage.getItem('value'))
 const img = document.querySelector('img')
 const h2 = document.getElementById('last')
+  if (!localStorage.getItem('value')){
+  localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
+  }
 
 
 if (!localStorage.getItem('img')){
@@ -100,9 +103,7 @@ let currentLevel = 1;
       ]
     }
   };
-  if (!localStorage.getItem('value')){
-  localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
-  }
+
   if (!localStorage.getItem('consist')){
   localStorage.setItem('consist', JSON.stringify([]))
   }
