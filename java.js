@@ -188,7 +188,7 @@ let currentLevel = 1;
       goalList.appendChild(row);
     });
     
-    console.log("bbalue", bbalue)
+    console.log("bbalue", bbalue, localStorage.getItem('value'))
         if (!localStorage.getItem('value')){
   localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
   }
