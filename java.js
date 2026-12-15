@@ -6,12 +6,17 @@ if (!sessionStorage.getItem("visited")) {
     sessionStorage.setItem("visited", "true");
     
 }
-const bbalue = JSON.parse(localStorage.getItem('value'))
-const img = document.querySelector('img')
-const h2 = document.getElementById('last')
+
   if (!localStorage.getItem('value')){
   localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
   }
+
+
+
+const bbalue = JSON.parse(localStorage.getItem('value'))
+const img = document.querySelector('img')
+const h2 = document.getElementById('last')
+
 
 
 if (!localStorage.getItem('img')){
@@ -189,9 +194,7 @@ let currentLevel = 1;
     });
     
     console.log("bbalue", bbalue, localStorage.getItem('value'))
-        if (!localStorage.getItem('value')){
-  localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
-  }
+
     const count = bbalue[currentLevel-1].filter((X) => X === true).length;
     console.log(count)
     document.getElementById("progressText").textContent = `${count} / 3 완료`;
