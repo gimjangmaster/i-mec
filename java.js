@@ -189,6 +189,9 @@ let currentLevel = 1;
     });
     
     console.log("bbalue", bbalue)
+        if (!localStorage.getItem('value')){
+  localStorage.setItem('value', JSON.stringify([[false, false, false],[false, false, false],[false, false, false]]))
+  }
     const count = bbalue[currentLevel-1].filter((X) => X === true).length;
     console.log(count)
     document.getElementById("progressText").textContent = `${count} / 3 완료`;
